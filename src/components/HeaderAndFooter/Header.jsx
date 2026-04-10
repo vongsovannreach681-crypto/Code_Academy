@@ -34,7 +34,7 @@ const Header = () => {
               Home
             </NavLink>
             <NavLink
-              to="/products"
+              to="/course"
               className={({ isActive }) =>
                 `text-[18px] font-semibold transition md:text-[18px] ${
                   isActive
@@ -123,7 +123,7 @@ const Header = () => {
               Home
             </NavLink>
             <NavLink
-              to="/products"
+              to="/course"
               className={({ isActive }) =>
                 `block rounded-lg px-3 py-2 text-[18px] font-semibold transition ${
                   isActive
